@@ -131,6 +131,10 @@ cat > /usr/lib/bootc/install/90-xfs.toml <<EOF
 type = "xfs"
 EOF
 
+cat > /usr/lib/bootc/kargs.d/00-eac.toml <<EOF
+kargs = ["lockdown=integrity iommu.passthrough=0 intel_iommu=on sysctl.kernel.kexec_load_disabled=1"]
+EOF
+
 EORUN
 
 # Cleanup
