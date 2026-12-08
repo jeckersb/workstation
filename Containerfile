@@ -97,6 +97,7 @@ moreutils \
 nodejs26-npm-bin \
 openssl-devel \
 ostree-devel \
+packit \
 pandoc \
 python3-virt-firmware \
 ruff \
