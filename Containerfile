@@ -95,6 +95,7 @@ libzstd-devel \
 lingot \
 moreutils \
 nodejs26-npm-bin \
+obs-studio \
 openssl-devel \
 ostree-devel \
 packit \
