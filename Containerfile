@@ -75,6 +75,7 @@ fsverity-utils \
 gcc-c++ \
 gdb \
 gh \
+gimp \
 git-email \
 gitk \
 glib2-devel \
